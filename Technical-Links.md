@@ -1,1 +1,1 @@
-https://semaphoreci.com/blog/2017/06/08/speeding-up-rails-pages-with-render-async.html    
+Speeding up rails page [Speeding ](https://semaphoreci.com/blog/2017/06/08/speeding-up-rails-pages-with-render-async.html) with render_asyc
