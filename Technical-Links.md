@@ -4,5 +4,5 @@ The twelve-factor app is a methodology for building software-as-a-service apps [
 
 [video on how to bootstrap rails 5 app](https://www.youtube.com/watch?v=ZPh19YUbC3A)
 
-[bootstrap documentation](https://v4-alpha.getbootstrap.com/layout/overview/) to setup with rails 5 
+[bootstrap documentation](https://v4-alpha.getbootstrap.com/layout/overview/) for the above video
  
