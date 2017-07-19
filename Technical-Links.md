@@ -8,3 +8,4 @@ The twelve-factor app is a methodology for building software-as-a-service apps [
 
 [a nice rail cast on rails asset pipe line ](http://railscasts.com/episodes/279-understanding-the-asset-pipeline?view=asciicast)
  
+[Lightbox for bootstrap](http://ashleydw.github.io/lightbox/)
